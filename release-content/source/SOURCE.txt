@@ -1,0 +1,24 @@
+RELEASE SOURCE NOTICE TEMPLATE — fill all fields and remove this heading before packaging
+
+Application: Vox-Unbound
+Application version / build identifier: {{APP_VERSION_AND_BUILD}}
+Canonical repository: https://github.com/RandomAffect/Vox-Unbound.git
+Exact source revision or protected release tag: {{SOURCE_REVISION}}
+Corresponding Source archive: {{SOURCE_ARCHIVE_URL}}
+Matching build instructions: {{BUILD_INSTRUCTIONS_URL_OR_ARCHIVE_PATH}}
+Source archive checksum, if supplied: {{SOURCE_ARCHIVE_CHECKSUM_OR_NOT_USED}}
+
+Base source license: GNU General Public License version 3 only
+Additional permission: Mobile Store Distribution and Installation Exception 1.0
+Exception scope and rights holders: LICENSING.md in the matching source archive ({{EXCEPTION_COVERAGE_REVISION}})
+
+The source archive and build materials correspond to this application release and are available to recipients at no additional charge under GPLv3. They include modifications, ordinary build and packaging files, required build configuration and entitlement declarations, dependency information, and the instructions needed to build the corresponding released program.
+
+A distributor relying on this exception may distribute the covered binary without enabling its replacement or the installation or execution of a modified binary on the recipient's target device. The exception waives the associated GPLv3 section 6 obligation to provide Installation Information. Private production signing keys, platform account credentials, and information required solely to overcome those installation restrictions may be kept private. The Corresponding Source includes the ordinary required build inputs.
+
+Accompanying files:
+  LICENSE.txt
+  MOBILE-STORE-EXCEPTION.md
+  THIRD_PARTY_NOTICES.md
+
+Retrieve this notice and the licensing documents through the application's own accessible Content > License and Source view.

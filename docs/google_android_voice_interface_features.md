@@ -4,7 +4,7 @@ Standalone Android application with a voice-operated document workspace
 
 Version 1.0\
 11 December 2026\
-Requirements and licensing-policy draft; implementation pending
+Requirements draft with implementation pending
 
 ## Contents
 
@@ -181,7 +181,7 @@ After an interruption, “Where am I?” identifies the current document, sectio
 
 ## 8. Licensing and release-source requirements
 
-**Requested license model:** GNU GPL version 3 only, with a separate Mobile Store Distribution and Installation Exception. Preserve the unmodified GPLv3 text. The exception is intended to permit original and derivative mobile binaries to use ordinary store packaging, signing, distribution controls, and restrictions on replacing the installed binary, including on Google Play and Apple’s App Store.
+This document is licensed under the [GNU General Public License, version 3 only](../LICENSE), with [Mobile Store Distribution and Installation Exception 1.0](../MOBILE-STORE-EXCEPTION.md). For authorized original and derivative releases, the exception permits the specified mobile-store packaging, signing, distribution controls, and restrictions on replacing installed binaries, including on Google Play and Apple’s App Store. See [LICENSING.md](../LICENSING.md) for coverage and [the release procedure](RELEASING_SOURCE.md) for packaging and source retrieval.
 
 **Installation waiver:** a distributor invoking the exception must not be required to enable replacement or execution of modified binaries on the recipient’s target device, or supply Installation Information otherwise required by GPLv3 section 6. Production signing keys, platform credentials, and device-unlocking methods are outside the required source package.
 
@@ -193,7 +193,7 @@ After an interruption, “Where am I?” identifies the current document, sectio
 
 **Scope of additional permission:** source-notice requirements attach to use of the exception; ordinary GPLv3 distribution remains available. Any relaxation of store-required contractual or technical restrictions must be confined to the supplied store binary and specified expressly in the operative exception. Other GPL obligations remain. The permission covers only material whose copyright holders authorize it.
 
-**Legal basis:** [GPLv3 section 1](https://www.gnu.org/licenses/gpl-3.0.html#section1) defines Corresponding Source; [section 6](https://www.gnu.org/licenses/gpl-3.0.html#section6) addresses binary distribution and conditional Installation Information obligations; [section 7](https://www.gnu.org/licenses/gpl-3.0.html#section7) permits additional permissions and their downstream removal. [Section 10](https://www.gnu.org/licenses/gpl-3.0.html#section10) governs downstream restrictions. This section records the requested licensing policy; final operative exception wording requires legal review.
+[GPLv3](../LICENSE) defines Corresponding Source in section 1 and addresses binary distribution and conditional Installation Information obligations in section 6. Section 7 governs additional permissions and their downstream removal. Section 10 governs downstream restrictions. The operative exception wording remains subject to legal review.
 
 ## 9. Validation tests and completion gates
 
@@ -224,7 +224,7 @@ These are proposed product tests and have not been executed. Use the intended de
 -   Corpus size, supported formats, source ownership, shared-storage provider, and helper access from a computer.
 -   Local indexing approach and any direct cloud/model interfaces, including license terms and cost.
 -   Filing semantics, concurrent editing, offline behavior, source-format fidelity, and performance targets.
--   Release source hosting, archive retention, build reproducibility, and final exception wording.
+-   Release source hosting, archive retention, build reproducibility, and review of the adopted exception wording.
 
 The implementation must meet the document, voice interaction, accessibility, licensing, and release-source requirements in this specification. No implementation or test completion is implied.
 
